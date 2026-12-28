@@ -1,7 +1,7 @@
 MOPS Download/Conversion Summary
 Year: 2025, Quarter: all
 Company Scope: Batch mode (all companies)
-Download Date: Mon Dec 21 08:44:58 UTC 2026
+Download Date: Mon Dec 28 09:38:20 UTC 2026
 Skip Existing Files: true
 Upload to Sheets: true
 =================

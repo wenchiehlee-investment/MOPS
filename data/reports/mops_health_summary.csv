@@ -1,2 +1,2 @@
 process_timestamp,download_timestamp,total_pdfs,total_mds,conversion_rate_pct,ocr_needed_count,pending_conversions,failed_conversions,latest_md_time,mops_financials_extracted_count,ready_to_use_rate_pct,checked_at,filing_focus_quarter,filing_deadline_date,days_since_filing_deadline,filing_overdue_count,filing_total_companies
-2026-12-27T18:39:16.596880+08:00,2026-12-27T18:38:51.892313+08:00,1203,1203,97.84,26,0,0,2026-12-27T18:38:51.888313+08:00,0,0.0,2026-12-27T18:39:16.596880+08:00,2026 Q3,2026-11-14,43,15,132
+2026-12-28T17:38:22.695222+08:00,2026-12-28T17:36:29.265620+08:00,1203,1203,97.84,26,0,0,2026-12-28T17:36:29.261620+08:00,0,0.0,2026-12-28T17:38:22.695222+08:00,2026 Q3,2026-11-14,44,15,132
